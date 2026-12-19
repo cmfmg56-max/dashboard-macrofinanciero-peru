@@ -9,7 +9,7 @@ Datos: BCRP, tabla `bcrp_analytics.fact_macro_mensual`. Último dato: nov-26 (in
 - Riesgo de crédito: dinero barato e ingresos reales que pierden poder de compra favorecen más endeudamiento y menor capacidad de pago.
 
 ## 2. Inflación: empezó como choque de oferta, pero ya contagia a la subyacente
-- La inflación total subió 4 pp en 2026, mientras la subyacente pasó de 2.13% (feb-26) a 3.32% (nov-26).
+- La inflación total subió 4 pp desde feb-2026, mientras la subyacente pasó de 2.13% (feb-26) a 3.32% (nov-26).
 - La subyacente ya superó el techo de la meta (3%) en oct-26: el choque empieza a trasladarse a precios de fondo.
 - Si la subyacente sigue subiendo, el BCRP tendría que subir la tasa, lo que encarece la deuda de los clientes.
 
@@ -25,7 +25,7 @@ Datos: BCRP, tabla `bcrp_analytics.fact_macro_mensual`. Último dato: nov-26 (in
 - Ripley tiene una morosidad de 3.35%, 0.60 pp sobre el sistema (en dic-20 la brecha llegó a 7.84 pp).
 
 ## Conclusión general
-Tasa real negativa, inflación subyacente sobre la meta y crédito de consumo acelerándose: la misma combinación que precedió el aumento de la morosidad de 2023-2024. Si el patrón se repite, la morosidad de consumo podría empezar a subir hacia fines de 2027. Conviene vigilar consumo y retail (Ripley, Falabella), recordando que castigos y reprogramaciones pueden ocultar el deterioro.
+Tasa real negativa, inflación subyacente sobre la meta y crédito de consumo acelerándose: la misma combinación que precedió el aumento de la morosidad de 2023-2024. Si el patrón se repite, la morosidad del sistema podría empezar a subir hacia fines de 2027. Conviene vigilar consumo y retail (Ripley, Falabella), recordando que castigos y reprogramaciones pueden ocultar el deterioro.
 
 ## Nota sobre las tarjetas
 La tarjeta "Tasa real" muestra el último mes con todos los datos (oct-26), mientras "Inflación anual" muestra nov-26, porque la tasa de referencia de noviembre aún no está en la base.
