@@ -1,0 +1,76 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "d16c522158e56dd880da",
+  "position": {
+    "x": 20.629316960859555,
+    "y": 15,
+    "z": 6000,
+    "height": 90,
+    "width": 1100.7214121258635,
+    "tabOrder": 5000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Monitor macrofinanciero del Perú: riesgo de crédito",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontSize": "32pt",
+                      "color": "#ffffff"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Fuente:",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontStyle": "italic",
+                      "fontSize": "12pt",
+                      "color": "#c9d6e3"
+                    }
+                  },
+                  {
+                    "value": " BCRP. Último dato: nov-26 (inflación y tipo de cambio), oct-26 (resto). ",
+                    "textStyle": {
+                      "fontStyle": "italic",
+                      "fontSize": "12pt",
+                      "color": "#c9d6e3"
+                    }
+                  },
+                  {
+                    "value": "Elaborado por",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontStyle": "italic",
+                      "fontSize": "12pt",
+                      "color": "#c9d6e3"
+                    }
+                  },
+                  {
+                    "value": " Carlos Manuel · linkedin.com/in/carlosmanuelq",
+                    "textStyle": {
+                      "fontStyle": "italic",
+                      "fontSize": "12pt",
+                      "color": "#c9d6e3"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

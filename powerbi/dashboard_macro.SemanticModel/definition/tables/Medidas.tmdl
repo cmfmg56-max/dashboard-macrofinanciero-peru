@@ -1,0 +1,88 @@
+table Medidas
+	lineageTag: 657160c3-5c1a-4a32-a855-15b1df539752
+
+	measure 'Tasa real actual' = LASTNONBLANKVALUE(fact_macro_mensual[fecha], MAX(fact_macro_mensual[tasa_real]))
+		formatString: 0.00
+		lineageTag: 9b6b78cb-8aa5-4d82-9217-d71914097f8e
+
+	measure 'Inflación actual' = LASTNONBLANKVALUE(fact_macro_mensual[fecha], MAX(fact_macro_mensual[inflacion]))
+		formatString: 0.00
+		lineageTag: 819e6f86-4530-4e25-8c30-ff91cf4a60c7
+
+	measure 'Morosidad actual' = LASTNONBLANKVALUE(fact_macro_mensual[fecha], MAX(fact_macro_mensual[morosidad]))
+		formatString: 0.00
+		lineageTag: e305470d-0bc9-467f-b9e4-313aa57e6269
+
+	measure 'Crédito consumo actual' = LASTNONBLANKVALUE(fact_macro_mensual[fecha], MAX(fact_macro_mensual[credito_consumo]))
+		formatString: 0.00
+		lineageTag: 0d0b4fc8-ced3-4771-b7f7-c5f63a2da10c
+
+	measure 'TC var anual actual' = LASTNONBLANKVALUE(fact_macro_mensual[fecha], MAX(fact_macro_mensual[tc_var_anual]))
+		formatString: 0.00
+		lineageTag: 2cc72584-6a8b-4e08-a027-616b74ac5e40
+
+	measure 'Semáforo inflación' = LASTNONBLANKVALUE(fact_macro_mensual[fecha], SELECTEDVALUE(fact_macro_mensual[semaforo_inflacion]))
+		lineageTag: 2ce0c272-5161-407a-ae8d-642fea34e5a4
+
+	measure 'Semáforo TC' = LASTNONBLANKVALUE(fact_macro_mensual[fecha], SELECTEDVALUE(fact_macro_mensual[semaforo_tipo_cambio]))
+		lineageTag: a272b922-2dc7-4274-bbf8-5d3d26f3039b
+
+	measure 'Semáforo morosidad' = LASTNONBLANKVALUE(fact_macro_mensual[fecha], SELECTEDVALUE(fact_macro_mensual[semaforo_morosidad]))
+		lineageTag: e57f1414-ac13-4297-bb70-8c7951aef3e8
+
+	measure 'Postura monetaria' = LASTNONBLANKVALUE(fact_macro_mensual[fecha], SELECTEDVALUE(fact_macro_mensual[postura_monetaria]))
+		lineageTag: a7582d71-fecd-4a6b-83db-98c02a49d08a
+
+	measure 'Color inflación' = SWITCH([Semáforo inflación], "Verde", "#2E7D32", "Amarillo", "#F9A825", "Rojo", "#C62828", "#808080")
+		lineageTag: 1e0f5867-9f27-499a-b724-576d1ad0c48a
+
+	measure 'Color TC' = SWITCH([Semáforo TC], "Verde", "#2E7D32", "Amarillo", "#F9A825", "Rojo", "#C62828", "#808080")
+		lineageTag: cc238c58-e428-406d-a278-bf9023faa39a
+
+	measure 'Color morosidad' = SWITCH([Semáforo morosidad], "Verde", "#2E7D32", "Amarillo", "#F9A825", "Rojo", "#C62828", "#808080")
+		lineageTag: 06610a9c-5e28-4d7c-9dca-d4018f8b3002
+
+	measure 'Color postura' =
+			
+			SWITCH (
+			    [Postura monetaria],
+			    "Expansiva",   "#C0392B",
+			    "Neutral",     "#7F8C9A",
+			    "Contractiva", "#1F3A5F",
+			    "#7F8C9A"
+			)
+		lineageTag: b5c65178-134c-40cd-887c-909d94354b66
+
+	measure 'TC actual' =
+			
+			LASTNONBLANKVALUE(
+			    fact_macro_mensual[fecha],
+			    SELECTEDVALUE(fact_macro_mensual[tipo_cambio])
+			)
+		lineageTag: d59f4776-fe0b-4db4-8c61-17d4c7dd618b
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Brecha Ripley actual' =
+			
+			LASTNONBLANKVALUE(
+			    fact_macro_mensual[fecha],
+			    SELECTEDVALUE(fact_macro_mensual[brecha_morosidad_ripley_pp])
+			)
+		lineageTag: 2a88b603-17c9-439e-936e-30216c8460d8
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition Medidas = m
+		mode: import
+		source =
+				let
+				  Origen = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i45W0lOKjQUA", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [#"Columna 1" = _t]),
+				    #"Columnas quitadas" = Table.RemoveColumns(Origen,{"Columna 1"})
+				in
+				  #"Columnas quitadas"
+
+	changedProperty = Name
+
+	annotation PBI_ResultType = Table
+

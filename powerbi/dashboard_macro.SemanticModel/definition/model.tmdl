@@ -1,0 +1,22 @@
+model Model
+	culture: es-ES
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: es-MX
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["fact_macro_mensual","Medidas"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table fact_macro_mensual
+ref table DateTableTemplate_5ce9e3d0-a8f7-49ee-88c9-28d5ac7ab9fb
+ref table LocalDateTable_628036ad-c83f-4c94-a6c3-bab90c36306e
+ref table Medidas
+
+ref cultureInfo es-ES
+

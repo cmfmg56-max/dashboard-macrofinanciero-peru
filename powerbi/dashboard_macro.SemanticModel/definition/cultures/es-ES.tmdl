@@ -1,0 +1,3031 @@
+cultureInfo es-ES
+
+	linguisticMetadata =
+			{
+			  "Version": "4.1.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "fact_macro_mensual": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_macro_mensual"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fact macro mensual": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fact_macro_mensual": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual.fecha": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_macro_mensual",
+			          "ConceptualProperty": "fecha"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fecha": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "fact_macro_mensual.fecha.jerarquía_de_fecha": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_macro_mensual",
+			          "VariationSource": "fecha",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Jerarquía de fechas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "jerarquía de fecha": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual.fecha.año": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_macro_mensual",
+			          "VariationSource": "fecha",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Jerarquía de fechas",
+			          "HierarchyLevel": "Año"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "año": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fecha año": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual.fecha.trimestre": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_macro_mensual",
+			          "VariationSource": "fecha",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Jerarquía de fechas",
+			          "HierarchyLevel": "Trimestre"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "trimestre": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fecha trimestre": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual.fecha.me": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_macro_mensual",
+			          "VariationSource": "fecha",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Jerarquía de fechas",
+			          "HierarchyLevel": "Mes"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "me": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fecha me": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual.fecha.día": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_macro_mensual",
+			          "VariationSource": "fecha",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Jerarquía de fechas",
+			          "HierarchyLevel": "Día"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "día": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fecha día": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual.inflacion": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_macro_mensual",
+			          "ConceptualProperty": "inflacion"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "inflacion": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual.inflacion_subyacente": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_macro_mensual",
+			          "ConceptualProperty": "inflacion_subyacente"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "inflacion subyacente": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "inflacion_subyacente": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual.tasa_referencia": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_macro_mensual",
+			          "ConceptualProperty": "tasa_referencia"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tasa referencia": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "tasa_referencia": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual.tipo_cambio": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_macro_mensual",
+			          "ConceptualProperty": "tipo_cambio"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tipo cambio": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "tipo_cambio": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual.credito_var": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_macro_mensual",
+			          "ConceptualProperty": "credito_var"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "credito var": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "credito_var": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual.credito_saldo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_macro_mensual",
+			          "ConceptualProperty": "credito_saldo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "credito saldo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "credito_saldo": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual.credito_empresa": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_macro_mensual",
+			          "ConceptualProperty": "credito_empresas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "credito empresa": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "credito_empresas": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual.credito_consumo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_macro_mensual",
+			          "ConceptualProperty": "credito_consumo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "credito consumo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "credito_consumo": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual.credito_hipotecario": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_macro_mensual",
+			          "ConceptualProperty": "credito_hipotecario"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "credito hipotecario": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "credito_hipotecario": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual.morosidad": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_macro_mensual",
+			          "ConceptualProperty": "morosidad"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "morosidad": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual.morosidad_falabella": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_macro_mensual",
+			          "ConceptualProperty": "morosidad_falabella"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "morosidad falabella": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "morosidad_falabella": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual.morosidad_ripley": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_macro_mensual",
+			          "ConceptualProperty": "morosidad_ripley"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "morosidad ripley": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "morosidad_ripley": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual.morosidad_mibanco": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_macro_mensual",
+			          "ConceptualProperty": "morosidad_mibanco"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "morosidad mibanco": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "morosidad_mibanco": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual.tasa_real": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_macro_mensual",
+			          "ConceptualProperty": "tasa_real"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tasa real": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "tasa_real": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual.inflacion_sobre_meta": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_macro_mensual",
+			          "ConceptualProperty": "inflacion_sobre_meta"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "inflacion sobre meta": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "inflacion_sobre_meta": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual.tc_var_mensual": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_macro_mensual",
+			          "ConceptualProperty": "tc_var_mensual"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tc var mensual": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "tc_var_mensual": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual.tc_var_anual": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_macro_mensual",
+			          "ConceptualProperty": "tc_var_anual"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tc var anual": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "tc_var_anual": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual.tc_prom_3m": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_macro_mensual",
+			          "ConceptualProperty": "tc_prom_3m"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tc prom 3m": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "tc_prom_3m": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual.morosidad_var_1_2m_pp": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_macro_mensual",
+			          "ConceptualProperty": "morosidad_var_12m_pp"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "morosidad var 1 2m pp": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "morosidad_var_12m_pp": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual.brecha_morosidad_ripley_pp": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_macro_mensual",
+			          "ConceptualProperty": "brecha_morosidad_ripley_pp"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "brecha morosidad ripley pp": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "brecha_morosidad_ripley_pp": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual.credito_consumo_prom_3m": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_macro_mensual",
+			          "ConceptualProperty": "credito_consumo_prom_3m"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "credito consumo prom 3m": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "credito_consumo_prom_3m": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual.semaforo_inflacion": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_macro_mensual",
+			          "ConceptualProperty": "semaforo_inflacion"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "semaforo inflacion": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "semaforo_inflacion": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual.postura_monetaria": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_macro_mensual",
+			          "ConceptualProperty": "postura_monetaria"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "postura monetaria": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "postura_monetaria": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual.semaforo_tipo_cambio": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_macro_mensual",
+			          "ConceptualProperty": "semaforo_tipo_cambio"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "semaforo tipo cambio": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "semaforo_tipo_cambio": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual.semaforo_morosidad": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_macro_mensual",
+			          "ConceptualProperty": "semaforo_morosidad"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "semaforo morosidad": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "semaforo_morosidad": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "medida": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "medida": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.tasa_real_actual": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Tasa real actual"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tasa real actual": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "tasa real real": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "tasa real existent": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "tasa real tangible": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "Tasa real (%)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "medida.inflación_actual": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Inflación actual"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "inflación actual": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "inflación real": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "inflación existent": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "inflación tangible": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "Inflación anual (%)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "medida.morosidad_actual": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Morosidad actual"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "morosidad actual": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "morosidad real": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "morosidad existent": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "morosidad tangible": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "Morosidad sistema (%)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "medida.crédito_consumo_actual": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Crédito consumo actual"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "crédito consumo actual": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "crédito consumo real": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "crédito consumo existent": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "crédito consumo tangible": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "Crédito consumo (%)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "medida.TC_var_anual_actual": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "TC var anual actual"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "TC var anual actual": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "tc var anual real": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "tc var anual existent": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "tc var anual tangible": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "Depreciación anual (%)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "medida.semáforo_inflación": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Semáforo inflación"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "semáforo inflación": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.semáforo_TC": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Semáforo TC"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "semáforo TC": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.semáforo_morosidad": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Semáforo morosidad"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "semáforo morosidad": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.postura_monetaria": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Postura monetaria"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "postura monetaria": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.color_inflación": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Color inflación"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "color inflación": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.color_TC": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Color TC"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "color TC": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "TC": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "medida.color_morosidad": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Color morosidad"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "color morosidad": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.color_postura": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Color postura"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "color postura": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.TC_actual": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "TC actual"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "TC actual": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "actual": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "tc real": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "tc existent": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "tc tangible": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "real": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "existent": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "tangible": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "Tipo de cambio (S/)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "medida.brecha_ripley_actual": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Brecha Ripley actual"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "brecha ripley actual": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "brecha ripley real": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "brecha ripley existent": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "brecha ripley tangible": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "Brecha Ripley (pp)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
+			    "fact_macro_mensual_fecha_me_has_fact_macro_mensual_fecha_día": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual.fecha.me": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual.fecha.me"
+			          }
+			        },
+			        "fact_macro_mensual.fecha.día": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual.fecha.día"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual.fecha.me"
+			            },
+			            "Object": {
+			              "Role": "fact_macro_mensual.fecha.día"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "me_have_días"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual.fecha.día"
+			            },
+			            "Object": {
+			              "Role": "fact_macro_mensual.fecha.me"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "días_have_me"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual.fecha.día"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "fact_macro_mensual.fecha.me"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "días_are_in_me"
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual_fecha_trimestre_has_fact_macro_mensual_fecha_me": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual.fecha.trimestre": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual.fecha.trimestre"
+			          }
+			        },
+			        "fact_macro_mensual.fecha.me": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual.fecha.me"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual.fecha.trimestre"
+			            },
+			            "Object": {
+			              "Role": "fact_macro_mensual.fecha.me"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_have_me"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual.fecha.me"
+			            },
+			            "Object": {
+			              "Role": "fact_macro_mensual.fecha.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "me_have_trimestres"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual.fecha.me"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "fact_macro_mensual.fecha.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "me_are_in_trimestres"
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual_fecha_año_has_fact_macro_mensual_fecha_trimestre": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual.fecha.año": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual.fecha.año"
+			          }
+			        },
+			        "fact_macro_mensual.fecha.trimestre": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual.fecha.trimestre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual.fecha.año"
+			            },
+			            "Object": {
+			              "Role": "fact_macro_mensual.fecha.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "años_have_trimestres"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual.fecha.trimestre"
+			            },
+			            "Object": {
+			              "Role": "fact_macro_mensual.fecha.año"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_have_años"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual.fecha.trimestre"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "fact_macro_mensual.fecha.año"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_are_in_años"
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual_fecha_jerarquía_de_fecha_has_fact_macro_mensual_fecha_día": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual.fecha.jerarquía_de_fecha": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual.fecha.jerarquía_de_fecha"
+			          }
+			        },
+			        "fact_macro_mensual.fecha.día": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual.fecha.día"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual.fecha.jerarquía_de_fecha"
+			            },
+			            "Object": {
+			              "Role": "fact_macro_mensual.fecha.día"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "jerarquía_de_fechas_have_días"
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual_fecha_jerarquía_de_fecha_has_fact_macro_mensual_fecha_me": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual.fecha.jerarquía_de_fecha": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual.fecha.jerarquía_de_fecha"
+			          }
+			        },
+			        "fact_macro_mensual.fecha.me": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual.fecha.me"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual.fecha.jerarquía_de_fecha"
+			            },
+			            "Object": {
+			              "Role": "fact_macro_mensual.fecha.me"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "jerarquía_de_fechas_have_me"
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual_fecha_jerarquía_de_fecha_has_fact_macro_mensual_fecha_trimestre": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual.fecha.jerarquía_de_fecha": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual.fecha.jerarquía_de_fecha"
+			          }
+			        },
+			        "fact_macro_mensual.fecha.trimestre": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual.fecha.trimestre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual.fecha.jerarquía_de_fecha"
+			            },
+			            "Object": {
+			              "Role": "fact_macro_mensual.fecha.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "jerarquía_de_fechas_have_trimestres"
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual_fecha_jerarquía_de_fecha_has_fact_macro_mensual_fecha_año": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual.fecha.jerarquía_de_fecha": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual.fecha.jerarquía_de_fecha"
+			          }
+			        },
+			        "fact_macro_mensual.fecha.año": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual.fecha.año"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual.fecha.jerarquía_de_fecha"
+			            },
+			            "Object": {
+			              "Role": "fact_macro_mensual.fecha.año"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "jerarquía_de_fechas_have_años"
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual_fecha_has_jerarquía_de_fecha": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual.fecha": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual.fecha"
+			          }
+			        },
+			        "fact_macro_mensual.fecha.jerarquía_de_fecha": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual.fecha.jerarquía_de_fecha"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual.fecha"
+			            },
+			            "Object": {
+			              "Role": "fact_macro_mensual.fecha.jerarquía_de_fecha"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fechas_have_jerarquía_de_fechas"
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual_has_medida_brecha_ripley_actual": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual"
+			          }
+			        },
+			        "medida.brecha_ripley_actual": {
+			          "Target": {
+			            "Entity": "medida.brecha_ripley_actual"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual"
+			            },
+			            "Object": {
+			              "Role": "medida.brecha_ripley_actual"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_macro_mensuals_have_brecha_ripley_actual"
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual_has_medida_TC_actual": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual"
+			          }
+			        },
+			        "medida.TC_actual": {
+			          "Target": {
+			            "Entity": "medida.TC_actual"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual"
+			            },
+			            "Object": {
+			              "Role": "medida.TC_actual"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_macro_mensuals_have_TC_actual"
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual_has_medida_color_postura": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual"
+			          }
+			        },
+			        "medida.color_postura": {
+			          "Target": {
+			            "Entity": "medida.color_postura"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual"
+			            },
+			            "Object": {
+			              "Role": "medida.color_postura"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_macro_mensuals_have_color_postura"
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual_has_medida_color_morosidad": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual"
+			          }
+			        },
+			        "medida.color_morosidad": {
+			          "Target": {
+			            "Entity": "medida.color_morosidad"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual"
+			            },
+			            "Object": {
+			              "Role": "medida.color_morosidad"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_macro_mensuals_have_color_morosidad"
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual_has_medida_color_TC": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual"
+			          }
+			        },
+			        "medida.color_TC": {
+			          "Target": {
+			            "Entity": "medida.color_TC"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual"
+			            },
+			            "Object": {
+			              "Role": "medida.color_TC"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_macro_mensuals_have_color_TC"
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual_has_medida_color_inflación": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual"
+			          }
+			        },
+			        "medida.color_inflación": {
+			          "Target": {
+			            "Entity": "medida.color_inflación"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual"
+			            },
+			            "Object": {
+			              "Role": "medida.color_inflación"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_macro_mensuals_have_color_inflación"
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual_has_medida_postura_monetaria": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual"
+			          }
+			        },
+			        "medida.postura_monetaria": {
+			          "Target": {
+			            "Entity": "medida.postura_monetaria"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual"
+			            },
+			            "Object": {
+			              "Role": "medida.postura_monetaria"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_macro_mensuals_have_postura_monetaria"
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual_has_medida_semáforo_morosidad": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual"
+			          }
+			        },
+			        "medida.semáforo_morosidad": {
+			          "Target": {
+			            "Entity": "medida.semáforo_morosidad"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual"
+			            },
+			            "Object": {
+			              "Role": "medida.semáforo_morosidad"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_macro_mensuals_have_semáforo_morosidad"
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual_has_medida_semáforo_TC": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual"
+			          }
+			        },
+			        "medida.semáforo_TC": {
+			          "Target": {
+			            "Entity": "medida.semáforo_TC"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual"
+			            },
+			            "Object": {
+			              "Role": "medida.semáforo_TC"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_macro_mensuals_have_semáforo_TC"
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual_has_medida_semáforo_inflación": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual"
+			          }
+			        },
+			        "medida.semáforo_inflación": {
+			          "Target": {
+			            "Entity": "medida.semáforo_inflación"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual"
+			            },
+			            "Object": {
+			              "Role": "medida.semáforo_inflación"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_macro_mensuals_have_semáforo_inflación"
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual_has_medida_TC_var_anual_actual": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual"
+			          }
+			        },
+			        "medida.TC_var_anual_actual": {
+			          "Target": {
+			            "Entity": "medida.TC_var_anual_actual"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual"
+			            },
+			            "Object": {
+			              "Role": "medida.TC_var_anual_actual"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_macro_mensuals_have_TC_var_anual_actual"
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual_has_medida_crédito_consumo_actual": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual"
+			          }
+			        },
+			        "medida.crédito_consumo_actual": {
+			          "Target": {
+			            "Entity": "medida.crédito_consumo_actual"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual"
+			            },
+			            "Object": {
+			              "Role": "medida.crédito_consumo_actual"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_macro_mensuals_have_crédito_consumo_actual"
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual_has_medida_morosidad_actual": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual"
+			          }
+			        },
+			        "medida.morosidad_actual": {
+			          "Target": {
+			            "Entity": "medida.morosidad_actual"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual"
+			            },
+			            "Object": {
+			              "Role": "medida.morosidad_actual"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_macro_mensuals_have_morosidad_actual"
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual_has_medida_inflación_actual": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual"
+			          }
+			        },
+			        "medida.inflación_actual": {
+			          "Target": {
+			            "Entity": "medida.inflación_actual"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual"
+			            },
+			            "Object": {
+			              "Role": "medida.inflación_actual"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_macro_mensuals_have_inflación_actual"
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual_has_medida_tasa_real_actual": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual"
+			          }
+			        },
+			        "medida.tasa_real_actual": {
+			          "Target": {
+			            "Entity": "medida.tasa_real_actual"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual"
+			            },
+			            "Object": {
+			              "Role": "medida.tasa_real_actual"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_macro_mensuals_have_tasa_real_actual"
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual_has_semaforo_morosidad": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual"
+			          }
+			        },
+			        "fact_macro_mensual.semaforo_morosidad": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual.semaforo_morosidad"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual"
+			            },
+			            "Object": {
+			              "Role": "fact_macro_mensual.semaforo_morosidad"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_macro_mensuals_have_semaforo_morosidads"
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual_has_semaforo_tipo_cambio": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual"
+			          }
+			        },
+			        "fact_macro_mensual.semaforo_tipo_cambio": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual.semaforo_tipo_cambio"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual"
+			            },
+			            "Object": {
+			              "Role": "fact_macro_mensual.semaforo_tipo_cambio"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_macro_mensuals_have_semaforo_tipo_cambios"
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual_has_postura_monetaria": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual"
+			          }
+			        },
+			        "fact_macro_mensual.postura_monetaria": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual.postura_monetaria"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual"
+			            },
+			            "Object": {
+			              "Role": "fact_macro_mensual.postura_monetaria"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_macro_mensuals_have_postura_monetarias"
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual_has_semaforo_inflacion": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual"
+			          }
+			        },
+			        "fact_macro_mensual.semaforo_inflacion": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual.semaforo_inflacion"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual"
+			            },
+			            "Object": {
+			              "Role": "fact_macro_mensual.semaforo_inflacion"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_macro_mensuals_have_semaforo_inflacions"
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual_has_credito_consumo_prom_3m": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual"
+			          }
+			        },
+			        "fact_macro_mensual.credito_consumo_prom_3m": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual.credito_consumo_prom_3m"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual"
+			            },
+			            "Object": {
+			              "Role": "fact_macro_mensual.credito_consumo_prom_3m"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_macro_mensuals_have_credito_consumo_prom_3m"
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual_has_brecha_morosidad_ripley_pp": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual"
+			          }
+			        },
+			        "fact_macro_mensual.brecha_morosidad_ripley_pp": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual.brecha_morosidad_ripley_pp"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual"
+			            },
+			            "Object": {
+			              "Role": "fact_macro_mensual.brecha_morosidad_ripley_pp"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_macro_mensuals_have_brecha_morosidad_ripley_pps"
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual_has_morosidad_var_1_2m_pp": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual"
+			          }
+			        },
+			        "fact_macro_mensual.morosidad_var_1_2m_pp": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual.morosidad_var_1_2m_pp"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual"
+			            },
+			            "Object": {
+			              "Role": "fact_macro_mensual.morosidad_var_1_2m_pp"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_macro_mensuals_have_morosidad_var_1_2m_pps"
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual_has_tc_prom_3m": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual"
+			          }
+			        },
+			        "fact_macro_mensual.tc_prom_3m": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual.tc_prom_3m"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual"
+			            },
+			            "Object": {
+			              "Role": "fact_macro_mensual.tc_prom_3m"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_macro_mensuals_have_tc_prom_3m"
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual_has_tc_var_anual": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual"
+			          }
+			        },
+			        "fact_macro_mensual.tc_var_anual": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual.tc_var_anual"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual"
+			            },
+			            "Object": {
+			              "Role": "fact_macro_mensual.tc_var_anual"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_macro_mensuals_have_tc_var_anuals"
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual_has_tc_var_mensual": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual"
+			          }
+			        },
+			        "fact_macro_mensual.tc_var_mensual": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual.tc_var_mensual"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual"
+			            },
+			            "Object": {
+			              "Role": "fact_macro_mensual.tc_var_mensual"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_macro_mensuals_have_tc_var_mensuals"
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual_has_inflacion_sobre_meta": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual"
+			          }
+			        },
+			        "fact_macro_mensual.inflacion_sobre_meta": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual.inflacion_sobre_meta"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual"
+			            },
+			            "Object": {
+			              "Role": "fact_macro_mensual.inflacion_sobre_meta"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_macro_mensuals_have_inflacion_sobre_meta"
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual_has_tasa_real": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual"
+			          }
+			        },
+			        "fact_macro_mensual.tasa_real": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual.tasa_real"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual"
+			            },
+			            "Object": {
+			              "Role": "fact_macro_mensual.tasa_real"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_macro_mensuals_have_tasa_reals"
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual_has_morosidad_mibanco": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual"
+			          }
+			        },
+			        "fact_macro_mensual.morosidad_mibanco": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual.morosidad_mibanco"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual"
+			            },
+			            "Object": {
+			              "Role": "fact_macro_mensual.morosidad_mibanco"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_macro_mensuals_have_morosidad_mibancos"
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual_has_morosidad_ripley": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual"
+			          }
+			        },
+			        "fact_macro_mensual.morosidad_ripley": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual.morosidad_ripley"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual"
+			            },
+			            "Object": {
+			              "Role": "fact_macro_mensual.morosidad_ripley"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_macro_mensuals_have_morosidad_ripley"
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual_has_morosidad_falabella": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual"
+			          }
+			        },
+			        "fact_macro_mensual.morosidad_falabella": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual.morosidad_falabella"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual"
+			            },
+			            "Object": {
+			              "Role": "fact_macro_mensual.morosidad_falabella"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_macro_mensuals_have_morosidad_falabellas"
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual_has_morosidad": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual"
+			          }
+			        },
+			        "fact_macro_mensual.morosidad": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual.morosidad"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual"
+			            },
+			            "Object": {
+			              "Role": "fact_macro_mensual.morosidad"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_macro_mensuals_have_morosidads"
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual_has_credito_hipotecario": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual"
+			          }
+			        },
+			        "fact_macro_mensual.credito_hipotecario": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual.credito_hipotecario"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual"
+			            },
+			            "Object": {
+			              "Role": "fact_macro_mensual.credito_hipotecario"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_macro_mensuals_have_credito_hipotecarios"
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual_has_credito_consumo": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual"
+			          }
+			        },
+			        "fact_macro_mensual.credito_consumo": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual.credito_consumo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual"
+			            },
+			            "Object": {
+			              "Role": "fact_macro_mensual.credito_consumo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_macro_mensuals_have_credito_consumos"
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual_has_credito_empresa": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual"
+			          }
+			        },
+			        "fact_macro_mensual.credito_empresa": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual.credito_empresa"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual"
+			            },
+			            "Object": {
+			              "Role": "fact_macro_mensual.credito_empresa"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_macro_mensuals_have_credito_empresas"
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual_has_credito_saldo": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual"
+			          }
+			        },
+			        "fact_macro_mensual.credito_saldo": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual.credito_saldo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual"
+			            },
+			            "Object": {
+			              "Role": "fact_macro_mensual.credito_saldo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_macro_mensuals_have_credito_saldos"
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual_has_credito_var": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual"
+			          }
+			        },
+			        "fact_macro_mensual.credito_var": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual.credito_var"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual"
+			            },
+			            "Object": {
+			              "Role": "fact_macro_mensual.credito_var"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_macro_mensuals_have_credito_vars"
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual_has_tipo_cambio": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual"
+			          }
+			        },
+			        "fact_macro_mensual.tipo_cambio": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual.tipo_cambio"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual"
+			            },
+			            "Object": {
+			              "Role": "fact_macro_mensual.tipo_cambio"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_macro_mensuals_have_tipo_cambios"
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual_has_tasa_referencia": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual"
+			          }
+			        },
+			        "fact_macro_mensual.tasa_referencia": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual.tasa_referencia"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual"
+			            },
+			            "Object": {
+			              "Role": "fact_macro_mensual.tasa_referencia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_macro_mensuals_have_tasa_referencias"
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual_has_inflacion_subyacente": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual"
+			          }
+			        },
+			        "fact_macro_mensual.inflacion_subyacente": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual.inflacion_subyacente"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual"
+			            },
+			            "Object": {
+			              "Role": "fact_macro_mensual.inflacion_subyacente"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_macro_mensuals_have_inflacion_subyacentes"
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual_has_inflacion": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual"
+			          }
+			        },
+			        "fact_macro_mensual.inflacion": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual.inflacion"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual"
+			            },
+			            "Object": {
+			              "Role": "fact_macro_mensual.inflacion"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_macro_mensuals_have_inflacions"
+			        }
+			      ]
+			    },
+			    "fact_macro_mensual_has_fecha": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_macro_mensual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_macro_mensual": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual"
+			          }
+			        },
+			        "fact_macro_mensual.fecha": {
+			          "Target": {
+			            "Entity": "fact_macro_mensual.fecha"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_macro_mensual"
+			            },
+			            "Object": {
+			              "Role": "fact_macro_mensual.fecha"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_macro_mensuals_have_fechas"
+			        }
+			      ]
+			    }
+			  },
+			  "Agents": {
+			    "Internal": {
+			      "Version": "1.1.0"
+			    }
+			  }
+			}
+		contentType: json
+

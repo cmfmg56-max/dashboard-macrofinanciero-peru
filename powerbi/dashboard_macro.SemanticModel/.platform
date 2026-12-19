@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "dashboard_macro"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "7c5baa56-90cd-4f7f-9527-61872230d70c"
+  }
+}

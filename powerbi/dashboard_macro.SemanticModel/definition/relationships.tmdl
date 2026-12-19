@@ -1,0 +1,5 @@
+relationship 69ad7610-1455-45cd-9541-5b40e8c60521
+	joinOnDateBehavior: datePartOnly
+	fromColumn: fact_macro_mensual.fecha
+	toColumn: LocalDateTable_628036ad-c83f-4c94-a6c3-bab90c36306e.Date
+

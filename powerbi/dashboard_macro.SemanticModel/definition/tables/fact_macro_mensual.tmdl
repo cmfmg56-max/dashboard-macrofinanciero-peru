@@ -1,0 +1,276 @@
+table fact_macro_mensual
+	lineageTag: d15c8e80-27a9-4b75-9ef6-df61da1a0958
+
+	column fecha
+		dataType: dateTime
+		formatString: yyyy-mm
+		lineageTag: 065bf6e7-ecb8-464c-bf93-636115f08563
+		summarizeBy: none
+		sourceColumn: fecha
+
+		variation Variation
+			isDefault
+			relationship: 69ad7610-1455-45cd-9541-5b40e8c60521
+			defaultHierarchy: LocalDateTable_628036ad-c83f-4c94-a6c3-bab90c36306e.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+		annotation PBI_FormatHint = {"isDateTimeCustom":true}
+
+	column inflacion
+		dataType: double
+		lineageTag: 33525630-547b-467e-97c0-7f171782a4be
+		summarizeBy: none
+		sourceColumn: inflacion
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column inflacion_subyacente
+		dataType: double
+		lineageTag: 38e077a2-a77d-4606-bb67-c3d2ced8b8b8
+		summarizeBy: none
+		sourceColumn: inflacion_subyacente
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column tasa_referencia
+		dataType: double
+		lineageTag: 2bd5d6d1-8123-4a2f-8d29-7d63923492ab
+		summarizeBy: none
+		sourceColumn: tasa_referencia
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column tipo_cambio
+		dataType: double
+		lineageTag: 33c37dd5-48fe-484c-aedf-0678b55d8a5d
+		summarizeBy: none
+		sourceColumn: tipo_cambio
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column credito_var
+		dataType: double
+		lineageTag: d28fbafb-9aec-4f9d-abac-ba29c47dfb6e
+		summarizeBy: none
+		sourceColumn: credito_var
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column credito_saldo
+		dataType: double
+		lineageTag: 8f0bfb08-ef75-4533-9cae-c976caf0d1f0
+		summarizeBy: none
+		sourceColumn: credito_saldo
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column credito_empresas
+		dataType: double
+		lineageTag: 2d784d69-d844-495c-b6f2-59db0f149463
+		summarizeBy: none
+		sourceColumn: credito_empresas
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column credito_consumo
+		dataType: double
+		lineageTag: 718dc58d-9392-49e7-8629-3ad0c11ea613
+		summarizeBy: none
+		sourceColumn: credito_consumo
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column credito_hipotecario
+		dataType: double
+		lineageTag: d886f2b3-cdc0-44dd-acaa-5b5894aa67c6
+		summarizeBy: none
+		sourceColumn: credito_hipotecario
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column morosidad
+		dataType: double
+		lineageTag: ac360368-e46f-4b63-aff4-4da3e3a83c48
+		summarizeBy: none
+		sourceColumn: morosidad
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column morosidad_falabella
+		dataType: double
+		lineageTag: df53ae70-244a-4cf7-8193-5c2931acda59
+		summarizeBy: none
+		sourceColumn: morosidad_falabella
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column morosidad_ripley
+		dataType: double
+		lineageTag: e061ae3d-c95b-412b-b9c7-c3aeceb987e3
+		summarizeBy: none
+		sourceColumn: morosidad_ripley
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column morosidad_mibanco
+		dataType: double
+		lineageTag: 5cd638b8-c624-4bbd-831b-bae637b8087f
+		summarizeBy: none
+		sourceColumn: morosidad_mibanco
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column tasa_real
+		dataType: double
+		lineageTag: b3f9c45e-ea30-400b-a912-aa1791c79d13
+		summarizeBy: none
+		sourceColumn: tasa_real
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column inflacion_sobre_meta
+		dataType: double
+		lineageTag: 04e8043d-fabf-4134-a33f-9df6f7fc03a4
+		summarizeBy: none
+		sourceColumn: inflacion_sobre_meta
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column tc_var_mensual
+		dataType: double
+		lineageTag: 66eb1f19-0973-4720-96fd-63c5bbc8dd28
+		summarizeBy: none
+		sourceColumn: tc_var_mensual
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column tc_var_anual
+		dataType: double
+		lineageTag: 8844f4a5-a4f8-42fc-a866-5f96ab4d72d5
+		summarizeBy: none
+		sourceColumn: tc_var_anual
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column tc_prom_3m
+		dataType: double
+		lineageTag: 58605028-9625-4a78-9cae-054a4fc97bc2
+		summarizeBy: none
+		sourceColumn: tc_prom_3m
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column morosidad_var_12m_pp
+		dataType: double
+		lineageTag: 396b72c9-80c5-4972-96fe-eaadd27f3310
+		summarizeBy: none
+		sourceColumn: morosidad_var_12m_pp
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column brecha_morosidad_ripley_pp
+		dataType: double
+		lineageTag: b6b635f5-e4f9-441f-b75b-252a0970f50f
+		summarizeBy: none
+		sourceColumn: brecha_morosidad_ripley_pp
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column credito_consumo_prom_3m
+		dataType: double
+		lineageTag: 910784ef-19c1-4fc2-95e2-be2340d7657e
+		summarizeBy: none
+		sourceColumn: credito_consumo_prom_3m
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column semaforo_inflacion
+		dataType: string
+		lineageTag: 419e35a2-dceb-4edf-bf02-93402af1aa29
+		summarizeBy: none
+		sourceColumn: semaforo_inflacion
+
+		annotation SummarizationSetBy = Automatic
+
+	column postura_monetaria
+		dataType: string
+		lineageTag: 94b9c160-d35a-4ee7-82df-0912ba164e0f
+		summarizeBy: none
+		sourceColumn: postura_monetaria
+
+		annotation SummarizationSetBy = Automatic
+
+	column semaforo_tipo_cambio
+		dataType: string
+		lineageTag: cf9e7e71-c3f0-4521-ad9a-a7d32e59b00d
+		summarizeBy: none
+		sourceColumn: semaforo_tipo_cambio
+
+		annotation SummarizationSetBy = Automatic
+
+	column semaforo_morosidad
+		dataType: string
+		lineageTag: 9626c3c2-de64-44b2-869e-701cc663433d
+		summarizeBy: none
+		sourceColumn: semaforo_morosidad
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_macro_mensual = m
+		mode: import
+		source =
+				let
+				  Origen = GoogleBigQuery.Database([BillingProject = null, UseStorageApi = null, ConnectionTimeout = null, CommandTimeout = null]),
+				  #"Navegación 1" = Origen{[Name = "macro-peru"]}[Data],
+				  #"Navegación 2" = #"Navegación 1"{[Name = "bcrp_analytics", Kind = "Schema"]}[Data],
+				  #"Navegación 3" = #"Navegación 2"{[Name = "fact_macro_mensual", Kind = "Table"]}[Data]
+				in
+				  #"Navegación 3"
+
+	annotation PBI_ResultType = Table
+
