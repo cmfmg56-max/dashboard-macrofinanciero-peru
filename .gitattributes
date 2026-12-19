@@ -1,0 +1,4 @@
+# Estadisticas de lenguaje en GitHub (linguist)
+# El notebook no cuenta como codigo; los .sql se muestran como SQL
+*.ipynb linguist-documentation
+*.sql linguist-language=SQL
