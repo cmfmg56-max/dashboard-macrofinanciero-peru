@@ -14,7 +14,7 @@ Dashboard en Power BI que cruza 13 series del BCRP (inflación, tasa de referenc
 3. **Riesgo de descalce cambiario bajo.** El dólar está en S/ 3.44 (máximo S/ 4.11 en sep-21) y la depreciación anual es 2.03%.
 4. **El ciclo de crédito se calienta.** El crédito de consumo crece 13.81% anual mientras la morosidad del sistema está en 2.75%, su mínimo desde 2018. En el ciclo anterior, la morosidad tocó su máximo (4.57%, may-24) unos **20 meses después** del pico del crédito (23.98%, sep-22).
 
-**Conclusión:** tasa real negativa, subyacente sobre la meta y consumo acelerándose es la combinación que precedió el alza de morosidad de 2023-2024. Si el patrón se repite, la morosidad de consumo podría subir hacia fines de 2027. Detalle en [docs/conclusiones.md](docs/conclusiones.md).
+**Conclusión:** tasa real negativa, subyacente sobre la meta y consumo acelerándose es la combinación que precedió el alza de morosidad de 2023-2024. Si el patrón se repite, la morosidad del sistema podría subir hacia fines de 2027. Detalle en [docs/conclusiones.md](docs/conclusiones.md).
 
 ## Páginas del dashboard
 
